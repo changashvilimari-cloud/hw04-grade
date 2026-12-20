@@ -1,5 +1,5 @@
 // Grade for a score from 0 to 100
-const score = 100;
+const score = 87;
 let grade;
 
 if (score>=91) {
